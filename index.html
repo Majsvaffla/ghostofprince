@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ghost of Prince</title>
+  <meta name="description" content="Recept på drinken Ghost of Prince – en imitation av och hyllning till världens godaste drink." />
+  <style>
+    :root{
+      --bg-1:#0f0a1a;      /* djup midnatt */
+      --bg-2:#24143b;      /* plommon */
+      --violet:#7c4bd6;    /* viol */
+      --violet-soft:#b79cff;
+      --accent:#e0d6ff;    /* mjuk highlight */
+      --ink:#f5f2ff;       /* text */
+      --ink-dim:#cabff1;
+      --card:#1b1130cc;    /* glasig panel */
+      --success:#9be7d0;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--ink);
+      background-color: var(--bg-2);
+      overflow-x:hidden;
+    }
+    .wrap{max-width:1100px; margin:0 auto; padding: clamp(16px, 3vw, 32px);}    
+
+    header{
+      display:flex; gap:22px; align-items:center; 
+      flex-direction: column;
+    }
+    a {
+      color: white;
+    }
+    .title{
+      display:flex; flex-direction:column; gap:6px; h1 {white-space: nowrap;};
+    }
+    h1{margin:0; font-size: clamp(32px, 6vw, 60px); letter-spacing:0.4px;}
+    .tagline{color:var(--ink-dim); font-size:clamp(14px, 2.2vw, 18px)}
+
+    .badge{
+      border:1px solid #ffffff26; padding:6px 10px; border-radius:999px; font-weight:600; 
+      backdrop-filter:saturate(140%) blur(6px); background: #ffffff0f; 
+    }
+
+    .grid{
+      display:grid; gap:18px; margin-top:28px; 
+      grid-template-columns: repeat(12, 1fr);
+    }
+    .card{
+      background:var(--card); border:1px solid #ffffff14; border-radius:20px; padding:22px; 
+      backdrop-filter: blur(6px) saturate(130%);
+      box-shadow: 0 20px 40px #00000066, inset 0 1px 0 #ffffff14;
+    }
+    img {
+      display: block;
+      height: auto;
+      width: 90vw;
+    }
+    .card h2{margin-top:0; font-size:clamp(20px, 3.2vw, 28px)}
+
+    .ingredients{grid-column: span 7}
+    .tools{grid-column: span 5}
+
+    ul.clean{list-style:none; padding:0; margin:0}
+    .li{
+      display:grid; grid-template-columns: auto 1fr; gap:12px; align-items:start; 
+      padding:10px 0; border-bottom:1px dashed #ffffff1e;
+    }
+    .li:last-child{border-bottom:none}
+    .amt{font-variant-numeric: tabular-nums; color:var(--violet-soft); min-width:68px}
+
+    .howto{grid-column: span 12}
+
+    .note{
+      grid-column: span 12; background: linear-gradient(180deg, #ffffff0d, #ffffff05); 
+      border:1px dashed #ffffff2b; display:flex; gap:14px; align-items:center
+    }
+    .note strong{color:var(--accent)}
+
+    .garnish{display:inline-block; padding:4px 10px; border-radius:999px; background:#ffffff10; border:1px solid #ffffff22}
+
+    footer{opacity:.75; font-size:14px; margin:28px 0 10px}
+
+    /* Violett blom-ornament */
+    .violet{
+      position:absolute; right: clamp(-30px, -8vw, -60px); top: clamp(10px, 6vw, 90px); 
+      width: clamp(160px, 22vw, 300px); opacity:.6; filter: drop-shadow(0 20px 30px #00000077)
+    }
+
+    /* Print-friendly */
+    @media print{
+      body{background:white; color:#222}
+      .card{background:white; box-shadow:none; border-color:#ddd}
+      .violet{display:none}
+      a.badge{border-color:#999; background:#f7f7f7}
+    }
+
+    /* Responsivitet */
+    @media (max-width: 860px){
+      .ingredients{grid-column: span 12}
+      .tools{grid-column: span 12}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrap">
+    <header>
+      <img src="on_a_marble_table.jpeg" />
+      <div class="title">
+        <h1>Ghost of Prince</h1>
+        <p class="tagline">En imitation av och hyllning till <a href="https://guiltypleasure.se/" target="_blank">världens godaste drink</a>.</p>
+      </div>
+    </header>
+
+    <section class="grid">
+      <article id="ingredienser" class="card ingredients" aria-labelledby="h2-ingredienser">
+        <h2 id="h2-ingredienser">Ingredienser</h2>
+        <ul class="clean" role="list">
+          <li class="li"><a href="https://www.systembolaget.se/produkt/sprit/herno-8692702/" target="_blank">Gin</a></li>
+          <li class="li"><a href="https://www.systembolaget.se/produkt/sprit/the-bitter-truth-8647402/" target="_blank">Viollikör</a></li>
+          <li class="li">Färskpressad citronjuice</li>
+          <li class="li"><a href="https://www.partykungen.se/monin-violet-syrup-71351.html" target="_blank">Violsockerlag</a></li>
+          <li class="li">Is</li>
+          <li class="li">Ingefärasockerlag (1:1 kokt med ingefära)</li>
+          <li class="li">Äggvita</li>
+          <li class="li">Flingsalt</li>
+        </ul>
+      </article>
+
+      <aside class="card tools" aria-labelledby="h2-verktyg">
+        <h2 id="h2-verktyg">Du behöver</h2>
+        <ul class="clean" role="list">
+          <li class="li">Shaker</li>
+          <li class="li">Jigger/mått</li>
+          <li class="li">Glas</li>
+          <li class="li">Citruspress</li>
+          <li class="li"><a href="https://www.bagarenochkocken.se/p/isi-gourmet-whip-sifon-for-varmt-och-kallt-05l_24277/" target="_blank">Sifon</a></li>
+        </ul>
+      </aside>
+
+      <article class="card howto" aria-labelledby="h2-gor-sa-har">
+        <h2 id="h2-gor-sa-har">Gör så här</h2>
+        <ol>
+          <li>Blanda lika delar gin, viollikör, citronjuice och violsockerlag i shakern. Skaka kall med is och häll upp i glas.</li>
+          <li>Blanda lika delar äggvita och ingefärasockerlag i sifonen.</li>
+          <li>Toppa drinken med fluffet från sifonen och strö flingsalt över.</li>
+          <li>Drick den!</li>
+          <li style="color: var(--card)">LÅT DRINKEN KNULLA RUNT I MUNNEN.</li>
+        </ol>
+      </article>
+    </section>
+  </div>
+</body>
+</html>
